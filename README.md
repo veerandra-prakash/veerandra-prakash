@@ -197,14 +197,6 @@ Fashion store with product listings, search and filters, cart, orders, authentic
   <img src="https://streak-stats.demolab.com/?user=veerandra-prakash&theme=dark&border=2563eb&background=0d1117&ring=3b82f6&fire=60a5fa&currStreakLabel=60a5fa&sideLabels=60a5fa" width="480" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=veerandra-prakash&bg_color=0d1117&color=60a5fa&line=2563eb&point=ffffff&area=true&area_color=2563eb&hide_border=true" width="100%" alt="Activity Graph" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/veerandra-prakash/veerandra-prakash/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
-</p>
-
 <img src="assets/divider.svg" width="100%" alt="divider" />
 
 <h2 align="center">📬 Let's Connect</h2>
