@@ -1,7 +1,9 @@
-<h1 align="center">Hi, I'm Veerandra Prakash A 👋</h1>
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Header" />
+</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=1000&color=3B82F6&center=true&vCenter=true&width=640&height=42&lines=B.Tech+AI+%26+Data+Science+Student+%F0%9F%8E%93;Full-Stack+MERN+%26+Mobile+Developer+%F0%9F%92%BB;AI%2C+IoT+%26+Computer+Vision+Builder+%F0%9F%A4%96;400%2B+LeetCode+%7C+1150%2B+SkillRack+%E2%9A%A1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=60A5FA&center=true&vCenter=true&width=900&height=45&lines=B.Tech+AI+%26+Data+Science+Student+%F0%9F%8E%93;Full-Stack+MERN+%26+Mobile+Developer+%F0%9F%92%BB;Agentic+AI+%26+Computer+Vision+Builder+%F0%9F%A4%96;IoT+%26+Edge+AI+Enthusiast+%F0%9F%93%A1;500%2B+LeetCode+%7C+1150%2B+SkillRack+%E2%9A%A1;India+Innovates+2026+Finalist+%F0%9F%8F%86" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -14,69 +16,111 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=veerandra-prakash&label=PROFILE%20VIEWS&color=2563eb&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/veerandra-prakash?style=for-the-badge&logo=github&color=2563eb&labelColor=0d1117" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/veerandra-prakash?style=for-the-badge&logo=github&color=2563eb&labelColor=0d1117" alt="Stars" />
 </p>
 
----
+<img src="assets/divider.svg" width="100%" alt="divider" />
 
-## 🔵 About Me
+<h2 align="center">👨‍💻 About Me</h2>
 
-I'm a **B.Tech Artificial Intelligence & Data Science** student at **Sri Eshwar College of Engineering** (2024–2028, CGPA **8.85** after 4 semesters).
+<p align="center">
+  I'm a <b>B.Tech Artificial Intelligence & Data Science</b> student at <b>Sri Eshwar College of Engineering</b><br/>
+  (2024–2028 · CGPA <b>8.85</b> after 4 semesters)
+</p>
 
-I build full-stack MERN applications, IoT and edge-AI systems, and computer-vision projects, and I've recently worked on **agentic AI** for security operations. I enjoy solving real-world problems and keep my problem-solving sharp with 400+ LeetCode, 300+ CodeChef and 1150+ SkillRack problems.
+<p align="center">
+  I build full-stack MERN applications, IoT and edge-AI systems, and computer-vision projects,<br/>
+  and I've recently worked on <b>agentic AI</b> for security operations.<br/>
+  I enjoy solving real-world problems and keep my skills sharp with 500+ LeetCode, 300+ CodeChef and 1150+ SkillRack problems.
+</p>
 
-- 🔭 **Latest work:** AI SecOps, an agentic AI threat-detection system
-- 🌱 **Currently focused on:** Agentic AI, Edge AI/IoT, full-stack development, DSA
-- 🏆 **Finalist,** India Innovates 2026
-- 🤝 **Open to:** internships and collaborations in AI, full-stack and IoT
-- 💬 **Ask me about:** MERN, Python, Java, DSA, computer vision, ML
+<table align="center">
+<tr>
+<td align="center" width="260"><h4>🔭 Latest Work</h4><sub>AI SecOps: agentic AI threat-detection system</sub></td>
+<td align="center" width="260"><h4>🌱 Currently Focused On</h4><sub>Agentic AI · Edge AI/IoT · Full-Stack · DSA</sub></td>
+</tr>
+<tr>
+<td align="center" width="260"><h4>🏆 Recent Highlight</h4><sub>Finalist, India Innovates 2026</sub></td>
+<td align="center" width="260"><h4>🤝 Open To</h4><sub>Internships & collaborations in AI, full-stack and IoT</sub></td>
+</tr>
+</table>
 
----
+<img src="assets/divider.svg" width="100%" alt="divider" />
 
-## 🚀 Featured Projects
+<h2 align="center">🚀 Featured Projects</h2>
 
-### ♻️ AI-Powered Smart Waste Management & Route Optimization System
-A hardware-software integrated system with **AI-based waste segregation**, **IoT smart bins**, **GPS live truck tracking**, **dynamic route optimization**, **WhatsApp notifications** and an **eco-reward system** to improve household segregation and collection efficiency.
+<table align="center">
+<tr>
+<td width="33%" valign="top">
 
-**Stack:** React Native · React.js · Node.js · Express.js · MongoDB · Python · Edge AI (YOLO / TensorFlow Lite) · ESP32 · GPS Module · Ultrasonic Sensor · Google Maps API · WhatsApp Cloud API · Socket.IO
+### ♻️ Smart Waste Management
+**AI + IoT + Route Optimization**
 
-[![GitHub](https://img.shields.io/badge/Source-GitHub-1e293b?style=for-the-badge&logo=github&logoColor=60A5FA&labelColor=0d1117)](https://github.com/veerandra-prakash/SMART_WASTE_REPO_NAME)
+AI-based waste segregation, IoT smart bins, GPS live truck tracking, dynamic route optimization, WhatsApp notifications and an eco-reward system.
 
-### 🤟 Real-Time Sign Language Recognition System
-An AI application that translates **hand gestures into text in real time** to support non-verbal communication, using webcam-based hand tracking and gesture classification.
+`React Native` `React` `Node.js` `MongoDB` `Python` `YOLO / TFLite` `ESP32` `Socket.IO` `Google Maps API`
 
-**Stack:** Python · OpenCV · MediaPipe · TensorFlow/Keras · NumPy
+[![Source](https://img.shields.io/badge/Source-GitHub-1e293b?style=for-the-badge&logo=github&logoColor=60A5FA&labelColor=0d1117)](https://github.com/veerandra-prakash/SMART_WASTE_REPO_NAME)
 
-[![GitHub](https://img.shields.io/badge/Source-GitHub-1e293b?style=for-the-badge&logo=github&logoColor=60A5FA&labelColor=0d1117)](https://github.com/veerandra-prakash/SIGN_LANGUAGE_REPO_NAME)
+</td>
+<td width="33%" valign="top">
 
-### 🛍️ Forever: Fashion E-Commerce Platform
-A full-stack e-commerce app for clothing and accessories with product listings, search and filters, cart management, order placement, user authentication, an **admin product-management panel** and a responsive design.
+### 🤟 Sign Language Recognition
+**Computer Vision + Deep Learning**
 
-**Stack:** MongoDB · Express.js · React.js · Node.js · REST API
+Translates hand gestures into text in real time using webcam-based hand tracking and gesture classification to support non-verbal communication.
 
-[![GitHub](https://img.shields.io/badge/Source-GitHub-1e293b?style=for-the-badge&logo=github&logoColor=60A5FA&labelColor=0d1117)](https://github.com/veerandra-prakash/FOREVER_REPO_NAME)
+`Python` `OpenCV` `MediaPipe` `TensorFlow` `Keras` `NumPy`
 
----
+[![Source](https://img.shields.io/badge/Source-GitHub-1e293b?style=for-the-badge&logo=github&logoColor=60A5FA&labelColor=0d1117)](https://github.com/veerandra-prakash/SIGN_LANGUAGE_REPO_NAME)
 
-## 💼 Internship Experience
+</td>
+<td width="33%" valign="top">
+
+### 🛍️ Forever E-Commerce
+**Full-Stack MERN Platform**
+
+Fashion store with product listings, search and filters, cart, orders, authentication, an admin product panel and a responsive design.
+
+`MongoDB` `Express` `React` `Node.js` `REST API`
+
+[![Source](https://img.shields.io/badge/Source-GitHub-1e293b?style=for-the-badge&logo=github&logoColor=60A5FA&labelColor=0d1117)](https://github.com/veerandra-prakash/FOREVER_REPO_NAME)
+
+</td>
+</tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" alt="divider" />
+
+<h2 align="center">💼 Internship Experience</h2>
 
 | Role | Organization | Duration | Highlights |
 |------|--------------|----------|------------|
 | **Agentic AI Intern** | — | Jun 2026 | Built **AI SecOps**, an agentic AI system that uses LLM-powered autonomous agents to automate security log analysis, threat detection and incident response, with threat prioritization and actionable remediation recommendations. |
 | **MERN Stack Development Intern** | Infoziant | Dec 2025 | Built a **Mobile Recharge Application** with MongoDB, Express.js, React.js and Node.js, including asset tracking, CRUD operations, RESTful APIs and responsive UIs. |
 
----
+<img src="assets/divider.svg" width="100%" alt="divider" />
 
-## 🏆 Achievements
+<h2 align="center">🏆 Achievements</h2>
 
-- 🥇 **Finalist,** India Innovates (2026)
-- 🥈 **1st Runner-Up,** DBMS & Java Contest, DAAFest (2025)
-- 🥈 **1st Runner-Up,** Wake and Code Contest (2025)
-- 🥉 **3rd Place,** Createathon (2025)
-- 🏅 **4th Place,** Freshathon, Project Expo 3.0 (2024)
+<p align="center">
+  <img src="https://img.shields.io/badge/🥇_India_Innovates-Finalist_2026-2563EB?style=for-the-badge&labelColor=0d1117" alt="India Innovates" />
+  <img src="https://img.shields.io/badge/🥈_DAAFest-1st_Runner--Up_DBMS_%26_Java_2025-2563EB?style=for-the-badge&labelColor=0d1117" alt="DAAFest" />
+  <img src="https://img.shields.io/badge/🥈_Wake_%26_Code-1st_Runner--Up_2025-2563EB?style=for-the-badge&labelColor=0d1117" alt="Wake and Code" />
+  <img src="https://img.shields.io/badge/🥉_Createathon-3rd_Place_2025-2563EB?style=for-the-badge&labelColor=0d1117" alt="Createathon" />
+  <img src="https://img.shields.io/badge/🏅_Freshathon-4th_Place_2024-2563EB?style=for-the-badge&labelColor=0d1117" alt="Freshathon" />
+</p>
 
----
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=veerandra-prakash&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=12&margin-h=12" alt="GitHub Trophies" />
+</p>
 
-## 🧩 Competitive Programming
+<img src="assets/divider.svg" width="100%" alt="divider" />
+
+<h2 align="center">🧩 Competitive Programming</h2>
+
+<div align="center">
 
 | Platform | Stats |
 |----------|-------|
@@ -85,15 +129,19 @@ A full-stack e-commerce app for clothing and accessories with product listings, 
 | **SkillRack** | 1150+ solved · Rank **18941** · 335 Bronzes · 10 certificates |
 | **HackerRank** | ⭐ 5-star in Java · SQL (Basic) certified |
 
+</div>
+
 <p align="center">
   <a href="https://leetcode.com/u/veerandra_prakash/">
     <img src="https://leetcard.jacoblin.cool/veerandra_prakash?theme=dark&font=Karma&border=0&radius=12" width="480" alt="LeetCode Stats" />
   </a>
 </p>
 
----
+<img src="assets/divider.svg" width="100%" alt="divider" />
 
-## 🎓 Education
+<h2 align="center">🎓 Education & Certifications</h2>
+
+<div align="center">
 
 | Level | Institution | Score | Year |
 |-------|-------------|-------|------|
@@ -101,38 +149,44 @@ A full-stack e-commerce app for clothing and accessories with product listings, 
 | HSC | Thaai Matric Hr. Sec. School | 94% | 2023–2024 |
 | SSLC | Thaai Matric Hr. Sec. School | 89.9% | 2021–2022 |
 
----
+</div>
 
-## 📜 Certifications
+<details>
+<summary><b>📜 View Certifications</b></summary>
+<br/>
 
-- SQL (Basic) — HackerRank (Nov 2025)
-- Mastering Python Programming — Udemy (Nov 2025)
-- Mastering Data Structures and Algorithms using C & C++ — Udemy (May 2025)
-- C/C++ Programming — IIT Bombay (Dec 2024)
-- Data Visualization using Power BI — Great Learning (Sep 2024)
+- SQL (Basic): HackerRank (Nov 2025)
+- Mastering Python Programming: Udemy (Nov 2025)
+- Mastering Data Structures and Algorithms using C & C++: Udemy (May 2025)
+- C/C++ Programming: IIT Bombay (Dec 2024)
+- Data Visualization using Power BI: Great Learning (Sep 2024)
 
----
+</details>
 
-## 🛠️ Tech Stack
+<img src="assets/divider.svg" width="100%" alt="divider" />
 
-**Languages**
-<p><img src="https://skillicons.dev/icons?i=c,cpp,py,java,cs,js,html,css&theme=dark" alt="Languages" /></p>
+<h2 align="center">🛠️ Tech Stack</h2>
 
-**Web & Backend**
-<p><img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,dotnet,mysql&theme=dark" alt="Web" /></p>
+<p align="center"><b>Languages</b></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=c,cpp,py,java,cs,js,html,css&theme=dark" alt="Languages" /></p>
 
-**AI, Data Science & IoT**
-<p><img src="https://skillicons.dev/icons?i=tensorflow,opencv,sklearn,pandas,numpy,arduino&theme=dark" alt="AI" /></p>
+<p align="center"><b>Web & Backend</b></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,dotnet,mysql&theme=dark" alt="Web" /></p>
 
-**Tools**
-<p><img src="https://skillicons.dev/icons?i=vscode,git,github,figma,jupyter,excel,powerpoint,canva&theme=dark" alt="Tools" /></p>
+<p align="center"><b>AI, Data Science & IoT</b></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=tensorflow,opencv,sklearn,pandas,numpy,arduino&theme=dark" alt="AI" /></p>
 
-**Core CS:** DSA · OOP · Operating Systems · DBMS · Computer Networks
-**Also:** Matplotlib · Seaborn · MediaPipe · Socket.IO · N8N · Power BI
+<p align="center"><b>Tools</b></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=vscode,git,github,figma,jupyter,excel,powerpoint,canva&theme=dark" alt="Tools" /></p>
 
----
+<p align="center">
+  <b>Core CS:</b> DSA · OOP · Operating Systems · DBMS · Computer Networks<br/>
+  <b>Also:</b> Matplotlib · Seaborn · MediaPipe · Socket.IO · N8N · Power BI
+</p>
 
-## 📊 GitHub Analytics
+<img src="assets/divider.svg" width="100%" alt="divider" />
+
+<h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api?username=veerandra-prakash&show_icons=true&bg_color=0d1117&title_color=60a5fa&text_color=e5e7eb&icon_color=3b82f6&border_color=2563eb&border_radius=8" width="440" alt="GitHub Stats" />
@@ -143,11 +197,25 @@ A full-stack e-commerce app for clothing and accessories with product listings, 
   <img src="https://streak-stats.demolab.com/?user=veerandra-prakash&theme=dark&border=2563eb&background=0d1117&ring=3b82f6&fire=60a5fa&currStreakLabel=60a5fa&sideLabels=60a5fa" width="480" alt="GitHub Streak" />
 </p>
 
----
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=veerandra-prakash&bg_color=0d1117&color=60a5fa&line=2563eb&point=ffffff&area=true&area_color=2563eb&hide_border=true" width="100%" alt="Activity Graph" />
+</p>
 
-## 📬 Let's Connect
+<p align="center">
+  <img src="https://raw.githubusercontent.com/veerandra-prakash/veerandra-prakash/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+</p>
 
-Open to internships, hackathon teams and collaborations in **AI, full-stack and IoT**.
+<img src="assets/divider.svg" width="100%" alt="divider" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/veerandraprakash)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-2563EB?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117)](mailto:veerandraprakash.a2024aids@sece.ac.in)
+<h2 align="center">📬 Let's Connect</h2>
+
+<p align="center"><i>Open to internships, hackathon teams and collaborations in <b>AI, full-stack and IoT</b>.</i></p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/veerandraprakash"><img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>
+  <a href="mailto:veerandraprakash.a2024aids@sece.ac.in"><img src="https://img.shields.io/badge/Email-Contact_Me-2563EB?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Footer" />
+</p>

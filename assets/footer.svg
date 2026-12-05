@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M0 50 C200 20 300 80 500 50 C700 20 800 80 1000 50 L1000 120 L0 120 Z;
+              M0 50 C200 80 300 20 500 50 C700 80 800 20 1000 50 L1000 120 L0 120 Z;
+              M0 50 C200 20 300 80 500 50 C700 20 800 80 1000 50 L1000 120 L0 120 Z"/>
+  </path>
+  <text x="500" y="95" text-anchor="middle" fill="#ffffff" font-size="16"
+        font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    Thanks for visiting! Let's build something great together.
+  </text>
+</svg>
